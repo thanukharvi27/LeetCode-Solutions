@@ -22,7 +22,7 @@ class Solution {
 
                 g = GCD(g, nums[j]);
 
-                lcm = (lcm / GCD(lcm, nums[j])) * nums[j];
+                lcm = (lcm * nums[j]) / GCD(lcm, nums[j]);
 
                 if (prod != lcm * g) {
                     break;
